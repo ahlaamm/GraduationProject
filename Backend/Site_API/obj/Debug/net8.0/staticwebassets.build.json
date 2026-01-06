@@ -1,0 +1,3009 @@
+{
+  "Version": 1,
+  "Hash": "RZUYcqIVg0afmjniSNiNPv9EtaD0ZQ/TceZ463sAYQU=",
+  "Source": "Site_API",
+  "BasePath": "_content/Site_API",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "Site_API\\wwwroot",
+      "Source": "Site_API",
+      "ContentRoot": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\",
+      "BasePath": "_content/Site_API",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\uploads\\cvs\\353a05de-4fba-4e84-b5ac-7ef628cbdd3c_API.DOC.pdf",
+      "SourceId": "Site_API",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\",
+      "BasePath": "_content/Site_API",
+      "RelativePath": "uploads/cvs/353a05de-4fba-4e84-b5ac-7ef628cbdd3c_API.DOC#[.{fingerprint}]?.pdf",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "5qm109hxby",
+      "Integrity": "TT16/zOfS5B+WV74DJenM7/lVPWhoIvNqJ4ocJs2jps=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\cvs\\353a05de-4fba-4e84-b5ac-7ef628cbdd3c_API.DOC.pdf"
+    },
+    {
+      "Identity": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\uploads\\cvs\\35f38a51-2abc-4c69-ae42-90639c644fe6_DataScienceCV.pdf",
+      "SourceId": "Site_API",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\",
+      "BasePath": "_content/Site_API",
+      "RelativePath": "uploads/cvs/35f38a51-2abc-4c69-ae42-90639c644fe6_DataScienceCV#[.{fingerprint}]?.pdf",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "pbngncr4yu",
+      "Integrity": "605dKu6sue+84eIRYw8UllUiEA8AM5QagbHwXZ9/Ppo=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\cvs\\35f38a51-2abc-4c69-ae42-90639c644fe6_DataScienceCV.pdf"
+    },
+    {
+      "Identity": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\uploads\\cvs\\436ed043-3e21-4c7b-a86c-e0c4d7055bf2_API.DOC.pdf",
+      "SourceId": "Site_API",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\",
+      "BasePath": "_content/Site_API",
+      "RelativePath": "uploads/cvs/436ed043-3e21-4c7b-a86c-e0c4d7055bf2_API.DOC#[.{fingerprint}]?.pdf",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "5qm109hxby",
+      "Integrity": "TT16/zOfS5B+WV74DJenM7/lVPWhoIvNqJ4ocJs2jps=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\cvs\\436ed043-3e21-4c7b-a86c-e0c4d7055bf2_API.DOC.pdf"
+    },
+    {
+      "Identity": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\uploads\\cvs\\4592af67-1763-45f4-bddb-bd7d0f4bad68_DataScienceCV.pdf",
+      "SourceId": "Site_API",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\",
+      "BasePath": "_content/Site_API",
+      "RelativePath": "uploads/cvs/4592af67-1763-45f4-bddb-bd7d0f4bad68_DataScienceCV#[.{fingerprint}]?.pdf",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "pbngncr4yu",
+      "Integrity": "605dKu6sue+84eIRYw8UllUiEA8AM5QagbHwXZ9/Ppo=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\cvs\\4592af67-1763-45f4-bddb-bd7d0f4bad68_DataScienceCV.pdf"
+    },
+    {
+      "Identity": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\uploads\\cvs\\55f0e3d4-6521-428b-bdd4-39eea6919861_API.DOC.pdf",
+      "SourceId": "Site_API",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\",
+      "BasePath": "_content/Site_API",
+      "RelativePath": "uploads/cvs/55f0e3d4-6521-428b-bdd4-39eea6919861_API.DOC#[.{fingerprint}]?.pdf",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "5qm109hxby",
+      "Integrity": "TT16/zOfS5B+WV74DJenM7/lVPWhoIvNqJ4ocJs2jps=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\cvs\\55f0e3d4-6521-428b-bdd4-39eea6919861_API.DOC.pdf"
+    },
+    {
+      "Identity": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\uploads\\cvs\\59a05c3d-0739-4def-8101-9840f24c4f61_API.DOC.pdf",
+      "SourceId": "Site_API",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\",
+      "BasePath": "_content/Site_API",
+      "RelativePath": "uploads/cvs/59a05c3d-0739-4def-8101-9840f24c4f61_API.DOC#[.{fingerprint}]?.pdf",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "5qm109hxby",
+      "Integrity": "TT16/zOfS5B+WV74DJenM7/lVPWhoIvNqJ4ocJs2jps=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\cvs\\59a05c3d-0739-4def-8101-9840f24c4f61_API.DOC.pdf"
+    },
+    {
+      "Identity": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\uploads\\cvs\\63bdcd18-d05a-4942-afc6-a8aa9905883e_the first cover.docx",
+      "SourceId": "Site_API",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\",
+      "BasePath": "_content/Site_API",
+      "RelativePath": "uploads/cvs/63bdcd18-d05a-4942-afc6-a8aa9905883e_the first cover#[.{fingerprint}]?.docx",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "bwtd8s90r3",
+      "Integrity": "m2BfK+rYuhlNNDgg3JawvIONA+X5EiFnzXNTkR20E8s=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\cvs\\63bdcd18-d05a-4942-afc6-a8aa9905883e_the first cover.docx"
+    },
+    {
+      "Identity": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\uploads\\cvs\\63fd7fb9-1c4e-4231-bbe6-8e9f3bf5d1ab_the first cover.docx",
+      "SourceId": "Site_API",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\",
+      "BasePath": "_content/Site_API",
+      "RelativePath": "uploads/cvs/63fd7fb9-1c4e-4231-bbe6-8e9f3bf5d1ab_the first cover#[.{fingerprint}]?.docx",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "bwtd8s90r3",
+      "Integrity": "m2BfK+rYuhlNNDgg3JawvIONA+X5EiFnzXNTkR20E8s=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\cvs\\63fd7fb9-1c4e-4231-bbe6-8e9f3bf5d1ab_the first cover.docx"
+    },
+    {
+      "Identity": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\uploads\\cvs\\6746c6ae-9c94-4a29-979c-c70b3e9c9faa_DotnetCV.pdf",
+      "SourceId": "Site_API",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\",
+      "BasePath": "_content/Site_API",
+      "RelativePath": "uploads/cvs/6746c6ae-9c94-4a29-979c-c70b3e9c9faa_DotnetCV#[.{fingerprint}]?.pdf",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "089wfeekqu",
+      "Integrity": "UMIhC931d0mNYvecVq4kJxbzmmyGaCVAF2eBvdcK+TI=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\cvs\\6746c6ae-9c94-4a29-979c-c70b3e9c9faa_DotnetCV.pdf"
+    },
+    {
+      "Identity": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\uploads\\cvs\\71324135-b07a-4ac9-83ff-71a355a3d6f4_API.DOC.pdf",
+      "SourceId": "Site_API",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\",
+      "BasePath": "_content/Site_API",
+      "RelativePath": "uploads/cvs/71324135-b07a-4ac9-83ff-71a355a3d6f4_API.DOC#[.{fingerprint}]?.pdf",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "5qm109hxby",
+      "Integrity": "TT16/zOfS5B+WV74DJenM7/lVPWhoIvNqJ4ocJs2jps=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\cvs\\71324135-b07a-4ac9-83ff-71a355a3d6f4_API.DOC.pdf"
+    },
+    {
+      "Identity": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\uploads\\cvs\\853f6d00-c5e8-4055-bfc5-84fd9b8a586b_API.DOC.pdf",
+      "SourceId": "Site_API",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\",
+      "BasePath": "_content/Site_API",
+      "RelativePath": "uploads/cvs/853f6d00-c5e8-4055-bfc5-84fd9b8a586b_API.DOC#[.{fingerprint}]?.pdf",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "5qm109hxby",
+      "Integrity": "TT16/zOfS5B+WV74DJenM7/lVPWhoIvNqJ4ocJs2jps=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\cvs\\853f6d00-c5e8-4055-bfc5-84fd9b8a586b_API.DOC.pdf"
+    },
+    {
+      "Identity": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\uploads\\cvs\\879adf44-fd14-4453-946c-6c60361bfb0d_API.DOC.pdf",
+      "SourceId": "Site_API",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\",
+      "BasePath": "_content/Site_API",
+      "RelativePath": "uploads/cvs/879adf44-fd14-4453-946c-6c60361bfb0d_API.DOC#[.{fingerprint}]?.pdf",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "5qm109hxby",
+      "Integrity": "TT16/zOfS5B+WV74DJenM7/lVPWhoIvNqJ4ocJs2jps=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\cvs\\879adf44-fd14-4453-946c-6c60361bfb0d_API.DOC.pdf"
+    },
+    {
+      "Identity": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\uploads\\cvs\\92028d81-a1e2-4eb2-9e93-85c87e803dd1_AhmedMahmoudMohamed-cv.pdf",
+      "SourceId": "Site_API",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\",
+      "BasePath": "_content/Site_API",
+      "RelativePath": "uploads/cvs/92028d81-a1e2-4eb2-9e93-85c87e803dd1_AhmedMahmoudMohamed-cv#[.{fingerprint}]?.pdf",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "zn1wyhwzsi",
+      "Integrity": "b9ZbB7WkpVBshOTVtn0S7fAhRMKr47uzr2h6YuUrEkk=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\cvs\\92028d81-a1e2-4eb2-9e93-85c87e803dd1_AhmedMahmoudMohamed-cv.pdf"
+    },
+    {
+      "Identity": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\uploads\\cvs\\960822be-e5e0-49ff-ad7c-b9b5a5fc1762_the first cover.docx",
+      "SourceId": "Site_API",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\",
+      "BasePath": "_content/Site_API",
+      "RelativePath": "uploads/cvs/960822be-e5e0-49ff-ad7c-b9b5a5fc1762_the first cover#[.{fingerprint}]?.docx",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "bwtd8s90r3",
+      "Integrity": "m2BfK+rYuhlNNDgg3JawvIONA+X5EiFnzXNTkR20E8s=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\cvs\\960822be-e5e0-49ff-ad7c-b9b5a5fc1762_the first cover.docx"
+    },
+    {
+      "Identity": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\uploads\\cvs\\9bf3662d-fb5f-4b02-8851-f9242f21f657_API.DOC.pdf",
+      "SourceId": "Site_API",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\",
+      "BasePath": "_content/Site_API",
+      "RelativePath": "uploads/cvs/9bf3662d-fb5f-4b02-8851-f9242f21f657_API.DOC#[.{fingerprint}]?.pdf",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "5qm109hxby",
+      "Integrity": "TT16/zOfS5B+WV74DJenM7/lVPWhoIvNqJ4ocJs2jps=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\cvs\\9bf3662d-fb5f-4b02-8851-f9242f21f657_API.DOC.pdf"
+    },
+    {
+      "Identity": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\uploads\\cvs\\a4dcb890-009a-4d1a-b221-6d26598a7dc6_DataScienceCV.pdf",
+      "SourceId": "Site_API",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\",
+      "BasePath": "_content/Site_API",
+      "RelativePath": "uploads/cvs/a4dcb890-009a-4d1a-b221-6d26598a7dc6_DataScienceCV#[.{fingerprint}]?.pdf",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "pbngncr4yu",
+      "Integrity": "605dKu6sue+84eIRYw8UllUiEA8AM5QagbHwXZ9/Ppo=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\cvs\\a4dcb890-009a-4d1a-b221-6d26598a7dc6_DataScienceCV.pdf"
+    },
+    {
+      "Identity": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\uploads\\cvs\\adcdc9a3-72f4-4b45-a110-4afba0add29b_API.DOC.pdf",
+      "SourceId": "Site_API",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\",
+      "BasePath": "_content/Site_API",
+      "RelativePath": "uploads/cvs/adcdc9a3-72f4-4b45-a110-4afba0add29b_API.DOC#[.{fingerprint}]?.pdf",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "5qm109hxby",
+      "Integrity": "TT16/zOfS5B+WV74DJenM7/lVPWhoIvNqJ4ocJs2jps=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\cvs\\adcdc9a3-72f4-4b45-a110-4afba0add29b_API.DOC.pdf"
+    },
+    {
+      "Identity": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\uploads\\cvs\\b01303db-5d4a-44c7-a2fe-917290adf820_API.DOC.pdf",
+      "SourceId": "Site_API",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\",
+      "BasePath": "_content/Site_API",
+      "RelativePath": "uploads/cvs/b01303db-5d4a-44c7-a2fe-917290adf820_API.DOC#[.{fingerprint}]?.pdf",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "5qm109hxby",
+      "Integrity": "TT16/zOfS5B+WV74DJenM7/lVPWhoIvNqJ4ocJs2jps=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\cvs\\b01303db-5d4a-44c7-a2fe-917290adf820_API.DOC.pdf"
+    },
+    {
+      "Identity": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\uploads\\cvs\\b059f7ce-341d-4e08-9f7f-17fd62a0cc8e_API.DOC.pdf",
+      "SourceId": "Site_API",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\",
+      "BasePath": "_content/Site_API",
+      "RelativePath": "uploads/cvs/b059f7ce-341d-4e08-9f7f-17fd62a0cc8e_API.DOC#[.{fingerprint}]?.pdf",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "5qm109hxby",
+      "Integrity": "TT16/zOfS5B+WV74DJenM7/lVPWhoIvNqJ4ocJs2jps=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\cvs\\b059f7ce-341d-4e08-9f7f-17fd62a0cc8e_API.DOC.pdf"
+    },
+    {
+      "Identity": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\uploads\\cvs\\b8d6d32b-a283-447d-b109-f8ef65b7336c_API.DOC.pdf",
+      "SourceId": "Site_API",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\",
+      "BasePath": "_content/Site_API",
+      "RelativePath": "uploads/cvs/b8d6d32b-a283-447d-b109-f8ef65b7336c_API.DOC#[.{fingerprint}]?.pdf",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "5qm109hxby",
+      "Integrity": "TT16/zOfS5B+WV74DJenM7/lVPWhoIvNqJ4ocJs2jps=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\cvs\\b8d6d32b-a283-447d-b109-f8ef65b7336c_API.DOC.pdf"
+    },
+    {
+      "Identity": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\uploads\\cvs\\d3acb537-7abc-439e-bc84-d291edc73a19_the first cover.docx",
+      "SourceId": "Site_API",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\",
+      "BasePath": "_content/Site_API",
+      "RelativePath": "uploads/cvs/d3acb537-7abc-439e-bc84-d291edc73a19_the first cover#[.{fingerprint}]?.docx",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "bwtd8s90r3",
+      "Integrity": "m2BfK+rYuhlNNDgg3JawvIONA+X5EiFnzXNTkR20E8s=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\cvs\\d3acb537-7abc-439e-bc84-d291edc73a19_the first cover.docx"
+    },
+    {
+      "Identity": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\uploads\\cvs\\dc188961-52e6-48dc-a0cc-8bcd2e9ea6d4_the first cover.docx",
+      "SourceId": "Site_API",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\",
+      "BasePath": "_content/Site_API",
+      "RelativePath": "uploads/cvs/dc188961-52e6-48dc-a0cc-8bcd2e9ea6d4_the first cover#[.{fingerprint}]?.docx",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "bwtd8s90r3",
+      "Integrity": "m2BfK+rYuhlNNDgg3JawvIONA+X5EiFnzXNTkR20E8s=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\cvs\\dc188961-52e6-48dc-a0cc-8bcd2e9ea6d4_the first cover.docx"
+    },
+    {
+      "Identity": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\uploads\\cvs\\f3901f54-baa6-47ed-ba70-5fa8f8d5c8b4_AhmedMahmoudMohamed-cv.pdf",
+      "SourceId": "Site_API",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\",
+      "BasePath": "_content/Site_API",
+      "RelativePath": "uploads/cvs/f3901f54-baa6-47ed-ba70-5fa8f8d5c8b4_AhmedMahmoudMohamed-cv#[.{fingerprint}]?.pdf",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "zn1wyhwzsi",
+      "Integrity": "b9ZbB7WkpVBshOTVtn0S7fAhRMKr47uzr2h6YuUrEkk=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\cvs\\f3901f54-baa6-47ed-ba70-5fa8f8d5c8b4_AhmedMahmoudMohamed-cv.pdf"
+    },
+    {
+      "Identity": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\uploads\\cvs\\fcc1d2b8-6aa8-45bb-86dc-cdfd2027fa9e_AhmedMahmoudMohamed-cv.pdf",
+      "SourceId": "Site_API",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\",
+      "BasePath": "_content/Site_API",
+      "RelativePath": "uploads/cvs/fcc1d2b8-6aa8-45bb-86dc-cdfd2027fa9e_AhmedMahmoudMohamed-cv#[.{fingerprint}]?.pdf",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "zn1wyhwzsi",
+      "Integrity": "b9ZbB7WkpVBshOTVtn0S7fAhRMKr47uzr2h6YuUrEkk=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\cvs\\fcc1d2b8-6aa8-45bb-86dc-cdfd2027fa9e_AhmedMahmoudMohamed-cv.pdf"
+    },
+    {
+      "Identity": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\uploads\\cvs\\fe559c9a-b91b-4d5c-abe6-83be0f711bbf_API.DOC.pdf",
+      "SourceId": "Site_API",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\",
+      "BasePath": "_content/Site_API",
+      "RelativePath": "uploads/cvs/fe559c9a-b91b-4d5c-abe6-83be0f711bbf_API.DOC#[.{fingerprint}]?.pdf",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "5qm109hxby",
+      "Integrity": "TT16/zOfS5B+WV74DJenM7/lVPWhoIvNqJ4ocJs2jps=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\cvs\\fe559c9a-b91b-4d5c-abe6-83be0f711bbf_API.DOC.pdf"
+    },
+    {
+      "Identity": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\uploads\\resumes\\4823897c-96a9-42c3-9724-676ce156d94c_DataScienceCV.pdf",
+      "SourceId": "Site_API",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\",
+      "BasePath": "_content/Site_API",
+      "RelativePath": "uploads/resumes/4823897c-96a9-42c3-9724-676ce156d94c_DataScienceCV#[.{fingerprint}]?.pdf",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "pbngncr4yu",
+      "Integrity": "605dKu6sue+84eIRYw8UllUiEA8AM5QagbHwXZ9/Ppo=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\resumes\\4823897c-96a9-42c3-9724-676ce156d94c_DataScienceCV.pdf"
+    },
+    {
+      "Identity": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\uploads\\resumes\\4f436832-e581-4b40-8d60-ec8dad535587_DotnetCV.pdf",
+      "SourceId": "Site_API",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\",
+      "BasePath": "_content/Site_API",
+      "RelativePath": "uploads/resumes/4f436832-e581-4b40-8d60-ec8dad535587_DotnetCV#[.{fingerprint}]?.pdf",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "089wfeekqu",
+      "Integrity": "UMIhC931d0mNYvecVq4kJxbzmmyGaCVAF2eBvdcK+TI=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\resumes\\4f436832-e581-4b40-8d60-ec8dad535587_DotnetCV.pdf"
+    },
+    {
+      "Identity": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\uploads\\resumes\\770090b2-1d88-4376-804a-9d20d63fe654_DotnetCV.pdf",
+      "SourceId": "Site_API",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\",
+      "BasePath": "_content/Site_API",
+      "RelativePath": "uploads/resumes/770090b2-1d88-4376-804a-9d20d63fe654_DotnetCV#[.{fingerprint}]?.pdf",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "089wfeekqu",
+      "Integrity": "UMIhC931d0mNYvecVq4kJxbzmmyGaCVAF2eBvdcK+TI=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\resumes\\770090b2-1d88-4376-804a-9d20d63fe654_DotnetCV.pdf"
+    },
+    {
+      "Identity": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\uploads\\resumes\\fc60a18b-ec66-41ca-a3a9-9c1c4a6a3bc7_DataScienceCV.pdf",
+      "SourceId": "Site_API",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\",
+      "BasePath": "_content/Site_API",
+      "RelativePath": "uploads/resumes/fc60a18b-ec66-41ca-a3a9-9c1c4a6a3bc7_DataScienceCV#[.{fingerprint}]?.pdf",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "pbngncr4yu",
+      "Integrity": "605dKu6sue+84eIRYw8UllUiEA8AM5QagbHwXZ9/Ppo=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\resumes\\fc60a18b-ec66-41ca-a3a9-9c1c4a6a3bc7_DataScienceCV.pdf"
+    }
+  ],
+  "Endpoints": [
+    {
+      "Route": "uploads/cvs/353a05de-4fba-4e84-b5ac-7ef628cbdd3c_API.DOC.5qm109hxby.pdf",
+      "AssetFile": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\uploads\\cvs\\353a05de-4fba-4e84-b5ac-7ef628cbdd3c_API.DOC.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "171151"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"TT16/zOfS5B+WV74DJenM7/lVPWhoIvNqJ4ocJs2jps=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 13 May 2025 17:15:21 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "5qm109hxby"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/cvs/353a05de-4fba-4e84-b5ac-7ef628cbdd3c_API.DOC.pdf"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-TT16/zOfS5B+WV74DJenM7/lVPWhoIvNqJ4ocJs2jps="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/cvs/353a05de-4fba-4e84-b5ac-7ef628cbdd3c_API.DOC.pdf",
+      "AssetFile": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\uploads\\cvs\\353a05de-4fba-4e84-b5ac-7ef628cbdd3c_API.DOC.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "171151"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"TT16/zOfS5B+WV74DJenM7/lVPWhoIvNqJ4ocJs2jps=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 13 May 2025 17:15:21 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-TT16/zOfS5B+WV74DJenM7/lVPWhoIvNqJ4ocJs2jps="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/cvs/35f38a51-2abc-4c69-ae42-90639c644fe6_DataScienceCV.pbngncr4yu.pdf",
+      "AssetFile": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\uploads\\cvs\\35f38a51-2abc-4c69-ae42-90639c644fe6_DataScienceCV.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "62497"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"605dKu6sue+84eIRYw8UllUiEA8AM5QagbHwXZ9/Ppo=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 31 Dec 1979 21:00:00 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "pbngncr4yu"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/cvs/35f38a51-2abc-4c69-ae42-90639c644fe6_DataScienceCV.pdf"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-605dKu6sue+84eIRYw8UllUiEA8AM5QagbHwXZ9/Ppo="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/cvs/35f38a51-2abc-4c69-ae42-90639c644fe6_DataScienceCV.pdf",
+      "AssetFile": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\uploads\\cvs\\35f38a51-2abc-4c69-ae42-90639c644fe6_DataScienceCV.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "62497"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"605dKu6sue+84eIRYw8UllUiEA8AM5QagbHwXZ9/Ppo=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 31 Dec 1979 21:00:00 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-605dKu6sue+84eIRYw8UllUiEA8AM5QagbHwXZ9/Ppo="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/cvs/436ed043-3e21-4c7b-a86c-e0c4d7055bf2_API.DOC.5qm109hxby.pdf",
+      "AssetFile": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\uploads\\cvs\\436ed043-3e21-4c7b-a86c-e0c4d7055bf2_API.DOC.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "171151"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"TT16/zOfS5B+WV74DJenM7/lVPWhoIvNqJ4ocJs2jps=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 10 May 2025 01:06:02 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "5qm109hxby"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/cvs/436ed043-3e21-4c7b-a86c-e0c4d7055bf2_API.DOC.pdf"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-TT16/zOfS5B+WV74DJenM7/lVPWhoIvNqJ4ocJs2jps="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/cvs/436ed043-3e21-4c7b-a86c-e0c4d7055bf2_API.DOC.pdf",
+      "AssetFile": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\uploads\\cvs\\436ed043-3e21-4c7b-a86c-e0c4d7055bf2_API.DOC.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "171151"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"TT16/zOfS5B+WV74DJenM7/lVPWhoIvNqJ4ocJs2jps=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 10 May 2025 01:06:02 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-TT16/zOfS5B+WV74DJenM7/lVPWhoIvNqJ4ocJs2jps="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/cvs/4592af67-1763-45f4-bddb-bd7d0f4bad68_DataScienceCV.pbngncr4yu.pdf",
+      "AssetFile": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\uploads\\cvs\\4592af67-1763-45f4-bddb-bd7d0f4bad68_DataScienceCV.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "62497"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"605dKu6sue+84eIRYw8UllUiEA8AM5QagbHwXZ9/Ppo=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 31 Dec 1979 21:00:00 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "pbngncr4yu"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/cvs/4592af67-1763-45f4-bddb-bd7d0f4bad68_DataScienceCV.pdf"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-605dKu6sue+84eIRYw8UllUiEA8AM5QagbHwXZ9/Ppo="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/cvs/4592af67-1763-45f4-bddb-bd7d0f4bad68_DataScienceCV.pdf",
+      "AssetFile": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\uploads\\cvs\\4592af67-1763-45f4-bddb-bd7d0f4bad68_DataScienceCV.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "62497"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"605dKu6sue+84eIRYw8UllUiEA8AM5QagbHwXZ9/Ppo=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 31 Dec 1979 21:00:00 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-605dKu6sue+84eIRYw8UllUiEA8AM5QagbHwXZ9/Ppo="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/cvs/55f0e3d4-6521-428b-bdd4-39eea6919861_API.DOC.5qm109hxby.pdf",
+      "AssetFile": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\uploads\\cvs\\55f0e3d4-6521-428b-bdd4-39eea6919861_API.DOC.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "171151"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"TT16/zOfS5B+WV74DJenM7/lVPWhoIvNqJ4ocJs2jps=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 13 May 2025 17:17:26 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "5qm109hxby"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/cvs/55f0e3d4-6521-428b-bdd4-39eea6919861_API.DOC.pdf"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-TT16/zOfS5B+WV74DJenM7/lVPWhoIvNqJ4ocJs2jps="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/cvs/55f0e3d4-6521-428b-bdd4-39eea6919861_API.DOC.pdf",
+      "AssetFile": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\uploads\\cvs\\55f0e3d4-6521-428b-bdd4-39eea6919861_API.DOC.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "171151"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"TT16/zOfS5B+WV74DJenM7/lVPWhoIvNqJ4ocJs2jps=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 13 May 2025 17:17:26 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-TT16/zOfS5B+WV74DJenM7/lVPWhoIvNqJ4ocJs2jps="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/cvs/59a05c3d-0739-4def-8101-9840f24c4f61_API.DOC.5qm109hxby.pdf",
+      "AssetFile": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\uploads\\cvs\\59a05c3d-0739-4def-8101-9840f24c4f61_API.DOC.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "171151"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"TT16/zOfS5B+WV74DJenM7/lVPWhoIvNqJ4ocJs2jps=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 10 May 2025 01:40:16 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "5qm109hxby"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/cvs/59a05c3d-0739-4def-8101-9840f24c4f61_API.DOC.pdf"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-TT16/zOfS5B+WV74DJenM7/lVPWhoIvNqJ4ocJs2jps="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/cvs/59a05c3d-0739-4def-8101-9840f24c4f61_API.DOC.pdf",
+      "AssetFile": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\uploads\\cvs\\59a05c3d-0739-4def-8101-9840f24c4f61_API.DOC.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "171151"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"TT16/zOfS5B+WV74DJenM7/lVPWhoIvNqJ4ocJs2jps=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 10 May 2025 01:40:16 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-TT16/zOfS5B+WV74DJenM7/lVPWhoIvNqJ4ocJs2jps="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/cvs/63bdcd18-d05a-4942-afc6-a8aa9905883e_the first cover.bwtd8s90r3.docx",
+      "AssetFile": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\uploads\\cvs\\63bdcd18-d05a-4942-afc6-a8aa9905883e_the first cover.docx",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1101020"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"m2BfK+rYuhlNNDgg3JawvIONA+X5EiFnzXNTkR20E8s=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 14 Jun 2025 22:23:36 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "bwtd8s90r3"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/cvs/63bdcd18-d05a-4942-afc6-a8aa9905883e_the first cover.docx"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-m2BfK+rYuhlNNDgg3JawvIONA+X5EiFnzXNTkR20E8s="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/cvs/63bdcd18-d05a-4942-afc6-a8aa9905883e_the first cover.docx",
+      "AssetFile": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\uploads\\cvs\\63bdcd18-d05a-4942-afc6-a8aa9905883e_the first cover.docx",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1101020"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"m2BfK+rYuhlNNDgg3JawvIONA+X5EiFnzXNTkR20E8s=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 14 Jun 2025 22:23:36 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-m2BfK+rYuhlNNDgg3JawvIONA+X5EiFnzXNTkR20E8s="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/cvs/63fd7fb9-1c4e-4231-bbe6-8e9f3bf5d1ab_the first cover.bwtd8s90r3.docx",
+      "AssetFile": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\uploads\\cvs\\63fd7fb9-1c4e-4231-bbe6-8e9f3bf5d1ab_the first cover.docx",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1101020"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"m2BfK+rYuhlNNDgg3JawvIONA+X5EiFnzXNTkR20E8s=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 11 Jun 2025 08:48:01 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "bwtd8s90r3"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/cvs/63fd7fb9-1c4e-4231-bbe6-8e9f3bf5d1ab_the first cover.docx"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-m2BfK+rYuhlNNDgg3JawvIONA+X5EiFnzXNTkR20E8s="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/cvs/63fd7fb9-1c4e-4231-bbe6-8e9f3bf5d1ab_the first cover.docx",
+      "AssetFile": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\uploads\\cvs\\63fd7fb9-1c4e-4231-bbe6-8e9f3bf5d1ab_the first cover.docx",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1101020"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"m2BfK+rYuhlNNDgg3JawvIONA+X5EiFnzXNTkR20E8s=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 11 Jun 2025 08:48:01 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-m2BfK+rYuhlNNDgg3JawvIONA+X5EiFnzXNTkR20E8s="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/cvs/6746c6ae-9c94-4a29-979c-c70b3e9c9faa_DotnetCV.089wfeekqu.pdf",
+      "AssetFile": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\uploads\\cvs\\6746c6ae-9c94-4a29-979c-c70b3e9c9faa_DotnetCV.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "62542"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"UMIhC931d0mNYvecVq4kJxbzmmyGaCVAF2eBvdcK+TI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 31 Dec 1979 21:00:00 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "089wfeekqu"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/cvs/6746c6ae-9c94-4a29-979c-c70b3e9c9faa_DotnetCV.pdf"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-UMIhC931d0mNYvecVq4kJxbzmmyGaCVAF2eBvdcK+TI="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/cvs/6746c6ae-9c94-4a29-979c-c70b3e9c9faa_DotnetCV.pdf",
+      "AssetFile": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\uploads\\cvs\\6746c6ae-9c94-4a29-979c-c70b3e9c9faa_DotnetCV.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "62542"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"UMIhC931d0mNYvecVq4kJxbzmmyGaCVAF2eBvdcK+TI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 31 Dec 1979 21:00:00 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-UMIhC931d0mNYvecVq4kJxbzmmyGaCVAF2eBvdcK+TI="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/cvs/71324135-b07a-4ac9-83ff-71a355a3d6f4_API.DOC.5qm109hxby.pdf",
+      "AssetFile": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\uploads\\cvs\\71324135-b07a-4ac9-83ff-71a355a3d6f4_API.DOC.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "171151"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"TT16/zOfS5B+WV74DJenM7/lVPWhoIvNqJ4ocJs2jps=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 10 May 2025 01:10:48 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "5qm109hxby"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/cvs/71324135-b07a-4ac9-83ff-71a355a3d6f4_API.DOC.pdf"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-TT16/zOfS5B+WV74DJenM7/lVPWhoIvNqJ4ocJs2jps="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/cvs/71324135-b07a-4ac9-83ff-71a355a3d6f4_API.DOC.pdf",
+      "AssetFile": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\uploads\\cvs\\71324135-b07a-4ac9-83ff-71a355a3d6f4_API.DOC.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "171151"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"TT16/zOfS5B+WV74DJenM7/lVPWhoIvNqJ4ocJs2jps=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 10 May 2025 01:10:48 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-TT16/zOfS5B+WV74DJenM7/lVPWhoIvNqJ4ocJs2jps="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/cvs/853f6d00-c5e8-4055-bfc5-84fd9b8a586b_API.DOC.5qm109hxby.pdf",
+      "AssetFile": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\uploads\\cvs\\853f6d00-c5e8-4055-bfc5-84fd9b8a586b_API.DOC.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "171151"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"TT16/zOfS5B+WV74DJenM7/lVPWhoIvNqJ4ocJs2jps=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 13 May 2025 17:33:54 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "5qm109hxby"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/cvs/853f6d00-c5e8-4055-bfc5-84fd9b8a586b_API.DOC.pdf"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-TT16/zOfS5B+WV74DJenM7/lVPWhoIvNqJ4ocJs2jps="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/cvs/853f6d00-c5e8-4055-bfc5-84fd9b8a586b_API.DOC.pdf",
+      "AssetFile": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\uploads\\cvs\\853f6d00-c5e8-4055-bfc5-84fd9b8a586b_API.DOC.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "171151"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"TT16/zOfS5B+WV74DJenM7/lVPWhoIvNqJ4ocJs2jps=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 13 May 2025 17:33:54 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-TT16/zOfS5B+WV74DJenM7/lVPWhoIvNqJ4ocJs2jps="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/cvs/879adf44-fd14-4453-946c-6c60361bfb0d_API.DOC.5qm109hxby.pdf",
+      "AssetFile": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\uploads\\cvs\\879adf44-fd14-4453-946c-6c60361bfb0d_API.DOC.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "171151"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"TT16/zOfS5B+WV74DJenM7/lVPWhoIvNqJ4ocJs2jps=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 14 May 2025 18:18:08 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "5qm109hxby"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/cvs/879adf44-fd14-4453-946c-6c60361bfb0d_API.DOC.pdf"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-TT16/zOfS5B+WV74DJenM7/lVPWhoIvNqJ4ocJs2jps="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/cvs/879adf44-fd14-4453-946c-6c60361bfb0d_API.DOC.pdf",
+      "AssetFile": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\uploads\\cvs\\879adf44-fd14-4453-946c-6c60361bfb0d_API.DOC.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "171151"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"TT16/zOfS5B+WV74DJenM7/lVPWhoIvNqJ4ocJs2jps=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 14 May 2025 18:18:08 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-TT16/zOfS5B+WV74DJenM7/lVPWhoIvNqJ4ocJs2jps="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/cvs/92028d81-a1e2-4eb2-9e93-85c87e803dd1_AhmedMahmoudMohamed-cv.pdf",
+      "AssetFile": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\uploads\\cvs\\92028d81-a1e2-4eb2-9e93-85c87e803dd1_AhmedMahmoudMohamed-cv.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "209970"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"b9ZbB7WkpVBshOTVtn0S7fAhRMKr47uzr2h6YuUrEkk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 14 Jun 2025 22:24:59 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-b9ZbB7WkpVBshOTVtn0S7fAhRMKr47uzr2h6YuUrEkk="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/cvs/92028d81-a1e2-4eb2-9e93-85c87e803dd1_AhmedMahmoudMohamed-cv.zn1wyhwzsi.pdf",
+      "AssetFile": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\uploads\\cvs\\92028d81-a1e2-4eb2-9e93-85c87e803dd1_AhmedMahmoudMohamed-cv.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "209970"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"b9ZbB7WkpVBshOTVtn0S7fAhRMKr47uzr2h6YuUrEkk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 14 Jun 2025 22:24:59 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "zn1wyhwzsi"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/cvs/92028d81-a1e2-4eb2-9e93-85c87e803dd1_AhmedMahmoudMohamed-cv.pdf"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-b9ZbB7WkpVBshOTVtn0S7fAhRMKr47uzr2h6YuUrEkk="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/cvs/960822be-e5e0-49ff-ad7c-b9b5a5fc1762_the first cover.bwtd8s90r3.docx",
+      "AssetFile": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\uploads\\cvs\\960822be-e5e0-49ff-ad7c-b9b5a5fc1762_the first cover.docx",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1101020"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"m2BfK+rYuhlNNDgg3JawvIONA+X5EiFnzXNTkR20E8s=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 11 Jun 2025 09:12:58 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "bwtd8s90r3"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/cvs/960822be-e5e0-49ff-ad7c-b9b5a5fc1762_the first cover.docx"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-m2BfK+rYuhlNNDgg3JawvIONA+X5EiFnzXNTkR20E8s="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/cvs/960822be-e5e0-49ff-ad7c-b9b5a5fc1762_the first cover.docx",
+      "AssetFile": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\uploads\\cvs\\960822be-e5e0-49ff-ad7c-b9b5a5fc1762_the first cover.docx",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1101020"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"m2BfK+rYuhlNNDgg3JawvIONA+X5EiFnzXNTkR20E8s=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 11 Jun 2025 09:12:58 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-m2BfK+rYuhlNNDgg3JawvIONA+X5EiFnzXNTkR20E8s="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/cvs/9bf3662d-fb5f-4b02-8851-f9242f21f657_API.DOC.5qm109hxby.pdf",
+      "AssetFile": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\uploads\\cvs\\9bf3662d-fb5f-4b02-8851-f9242f21f657_API.DOC.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "171151"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"TT16/zOfS5B+WV74DJenM7/lVPWhoIvNqJ4ocJs2jps=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 10 May 2025 01:40:42 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "5qm109hxby"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/cvs/9bf3662d-fb5f-4b02-8851-f9242f21f657_API.DOC.pdf"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-TT16/zOfS5B+WV74DJenM7/lVPWhoIvNqJ4ocJs2jps="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/cvs/9bf3662d-fb5f-4b02-8851-f9242f21f657_API.DOC.pdf",
+      "AssetFile": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\uploads\\cvs\\9bf3662d-fb5f-4b02-8851-f9242f21f657_API.DOC.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "171151"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"TT16/zOfS5B+WV74DJenM7/lVPWhoIvNqJ4ocJs2jps=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 10 May 2025 01:40:42 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-TT16/zOfS5B+WV74DJenM7/lVPWhoIvNqJ4ocJs2jps="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/cvs/a4dcb890-009a-4d1a-b221-6d26598a7dc6_DataScienceCV.pbngncr4yu.pdf",
+      "AssetFile": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\uploads\\cvs\\a4dcb890-009a-4d1a-b221-6d26598a7dc6_DataScienceCV.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "62497"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"605dKu6sue+84eIRYw8UllUiEA8AM5QagbHwXZ9/Ppo=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 31 Dec 1979 21:00:00 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "pbngncr4yu"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/cvs/a4dcb890-009a-4d1a-b221-6d26598a7dc6_DataScienceCV.pdf"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-605dKu6sue+84eIRYw8UllUiEA8AM5QagbHwXZ9/Ppo="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/cvs/a4dcb890-009a-4d1a-b221-6d26598a7dc6_DataScienceCV.pdf",
+      "AssetFile": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\uploads\\cvs\\a4dcb890-009a-4d1a-b221-6d26598a7dc6_DataScienceCV.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "62497"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"605dKu6sue+84eIRYw8UllUiEA8AM5QagbHwXZ9/Ppo=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 31 Dec 1979 21:00:00 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-605dKu6sue+84eIRYw8UllUiEA8AM5QagbHwXZ9/Ppo="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/cvs/adcdc9a3-72f4-4b45-a110-4afba0add29b_API.DOC.5qm109hxby.pdf",
+      "AssetFile": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\uploads\\cvs\\adcdc9a3-72f4-4b45-a110-4afba0add29b_API.DOC.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "171151"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"TT16/zOfS5B+WV74DJenM7/lVPWhoIvNqJ4ocJs2jps=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 13 May 2025 17:10:08 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "5qm109hxby"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/cvs/adcdc9a3-72f4-4b45-a110-4afba0add29b_API.DOC.pdf"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-TT16/zOfS5B+WV74DJenM7/lVPWhoIvNqJ4ocJs2jps="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/cvs/adcdc9a3-72f4-4b45-a110-4afba0add29b_API.DOC.pdf",
+      "AssetFile": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\uploads\\cvs\\adcdc9a3-72f4-4b45-a110-4afba0add29b_API.DOC.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "171151"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"TT16/zOfS5B+WV74DJenM7/lVPWhoIvNqJ4ocJs2jps=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 13 May 2025 17:10:08 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-TT16/zOfS5B+WV74DJenM7/lVPWhoIvNqJ4ocJs2jps="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/cvs/b01303db-5d4a-44c7-a2fe-917290adf820_API.DOC.5qm109hxby.pdf",
+      "AssetFile": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\uploads\\cvs\\b01303db-5d4a-44c7-a2fe-917290adf820_API.DOC.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "171151"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"TT16/zOfS5B+WV74DJenM7/lVPWhoIvNqJ4ocJs2jps=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 10 May 2025 01:12:24 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "5qm109hxby"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/cvs/b01303db-5d4a-44c7-a2fe-917290adf820_API.DOC.pdf"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-TT16/zOfS5B+WV74DJenM7/lVPWhoIvNqJ4ocJs2jps="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/cvs/b01303db-5d4a-44c7-a2fe-917290adf820_API.DOC.pdf",
+      "AssetFile": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\uploads\\cvs\\b01303db-5d4a-44c7-a2fe-917290adf820_API.DOC.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "171151"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"TT16/zOfS5B+WV74DJenM7/lVPWhoIvNqJ4ocJs2jps=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 10 May 2025 01:12:24 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-TT16/zOfS5B+WV74DJenM7/lVPWhoIvNqJ4ocJs2jps="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/cvs/b059f7ce-341d-4e08-9f7f-17fd62a0cc8e_API.DOC.5qm109hxby.pdf",
+      "AssetFile": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\uploads\\cvs\\b059f7ce-341d-4e08-9f7f-17fd62a0cc8e_API.DOC.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "171151"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"TT16/zOfS5B+WV74DJenM7/lVPWhoIvNqJ4ocJs2jps=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 10 May 2025 01:05:40 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "5qm109hxby"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/cvs/b059f7ce-341d-4e08-9f7f-17fd62a0cc8e_API.DOC.pdf"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-TT16/zOfS5B+WV74DJenM7/lVPWhoIvNqJ4ocJs2jps="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/cvs/b059f7ce-341d-4e08-9f7f-17fd62a0cc8e_API.DOC.pdf",
+      "AssetFile": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\uploads\\cvs\\b059f7ce-341d-4e08-9f7f-17fd62a0cc8e_API.DOC.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "171151"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"TT16/zOfS5B+WV74DJenM7/lVPWhoIvNqJ4ocJs2jps=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 10 May 2025 01:05:40 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-TT16/zOfS5B+WV74DJenM7/lVPWhoIvNqJ4ocJs2jps="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/cvs/b8d6d32b-a283-447d-b109-f8ef65b7336c_API.DOC.5qm109hxby.pdf",
+      "AssetFile": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\uploads\\cvs\\b8d6d32b-a283-447d-b109-f8ef65b7336c_API.DOC.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "171151"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"TT16/zOfS5B+WV74DJenM7/lVPWhoIvNqJ4ocJs2jps=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 13 May 2025 17:23:11 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "5qm109hxby"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/cvs/b8d6d32b-a283-447d-b109-f8ef65b7336c_API.DOC.pdf"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-TT16/zOfS5B+WV74DJenM7/lVPWhoIvNqJ4ocJs2jps="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/cvs/b8d6d32b-a283-447d-b109-f8ef65b7336c_API.DOC.pdf",
+      "AssetFile": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\uploads\\cvs\\b8d6d32b-a283-447d-b109-f8ef65b7336c_API.DOC.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "171151"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"TT16/zOfS5B+WV74DJenM7/lVPWhoIvNqJ4ocJs2jps=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 13 May 2025 17:23:11 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-TT16/zOfS5B+WV74DJenM7/lVPWhoIvNqJ4ocJs2jps="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/cvs/d3acb537-7abc-439e-bc84-d291edc73a19_the first cover.bwtd8s90r3.docx",
+      "AssetFile": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\uploads\\cvs\\d3acb537-7abc-439e-bc84-d291edc73a19_the first cover.docx",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1101020"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"m2BfK+rYuhlNNDgg3JawvIONA+X5EiFnzXNTkR20E8s=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 10 Jun 2025 20:20:39 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "bwtd8s90r3"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/cvs/d3acb537-7abc-439e-bc84-d291edc73a19_the first cover.docx"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-m2BfK+rYuhlNNDgg3JawvIONA+X5EiFnzXNTkR20E8s="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/cvs/d3acb537-7abc-439e-bc84-d291edc73a19_the first cover.docx",
+      "AssetFile": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\uploads\\cvs\\d3acb537-7abc-439e-bc84-d291edc73a19_the first cover.docx",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1101020"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"m2BfK+rYuhlNNDgg3JawvIONA+X5EiFnzXNTkR20E8s=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 10 Jun 2025 20:20:39 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-m2BfK+rYuhlNNDgg3JawvIONA+X5EiFnzXNTkR20E8s="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/cvs/dc188961-52e6-48dc-a0cc-8bcd2e9ea6d4_the first cover.bwtd8s90r3.docx",
+      "AssetFile": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\uploads\\cvs\\dc188961-52e6-48dc-a0cc-8bcd2e9ea6d4_the first cover.docx",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1101020"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"m2BfK+rYuhlNNDgg3JawvIONA+X5EiFnzXNTkR20E8s=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 11 Jun 2025 08:41:17 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "bwtd8s90r3"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/cvs/dc188961-52e6-48dc-a0cc-8bcd2e9ea6d4_the first cover.docx"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-m2BfK+rYuhlNNDgg3JawvIONA+X5EiFnzXNTkR20E8s="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/cvs/dc188961-52e6-48dc-a0cc-8bcd2e9ea6d4_the first cover.docx",
+      "AssetFile": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\uploads\\cvs\\dc188961-52e6-48dc-a0cc-8bcd2e9ea6d4_the first cover.docx",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1101020"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"m2BfK+rYuhlNNDgg3JawvIONA+X5EiFnzXNTkR20E8s=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 11 Jun 2025 08:41:17 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-m2BfK+rYuhlNNDgg3JawvIONA+X5EiFnzXNTkR20E8s="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/cvs/f3901f54-baa6-47ed-ba70-5fa8f8d5c8b4_AhmedMahmoudMohamed-cv.pdf",
+      "AssetFile": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\uploads\\cvs\\f3901f54-baa6-47ed-ba70-5fa8f8d5c8b4_AhmedMahmoudMohamed-cv.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "209970"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"b9ZbB7WkpVBshOTVtn0S7fAhRMKr47uzr2h6YuUrEkk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 14 Jun 2025 23:17:49 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-b9ZbB7WkpVBshOTVtn0S7fAhRMKr47uzr2h6YuUrEkk="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/cvs/f3901f54-baa6-47ed-ba70-5fa8f8d5c8b4_AhmedMahmoudMohamed-cv.zn1wyhwzsi.pdf",
+      "AssetFile": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\uploads\\cvs\\f3901f54-baa6-47ed-ba70-5fa8f8d5c8b4_AhmedMahmoudMohamed-cv.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "209970"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"b9ZbB7WkpVBshOTVtn0S7fAhRMKr47uzr2h6YuUrEkk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 14 Jun 2025 23:17:49 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "zn1wyhwzsi"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/cvs/f3901f54-baa6-47ed-ba70-5fa8f8d5c8b4_AhmedMahmoudMohamed-cv.pdf"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-b9ZbB7WkpVBshOTVtn0S7fAhRMKr47uzr2h6YuUrEkk="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/cvs/fcc1d2b8-6aa8-45bb-86dc-cdfd2027fa9e_AhmedMahmoudMohamed-cv.pdf",
+      "AssetFile": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\uploads\\cvs\\fcc1d2b8-6aa8-45bb-86dc-cdfd2027fa9e_AhmedMahmoudMohamed-cv.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "209970"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"b9ZbB7WkpVBshOTVtn0S7fAhRMKr47uzr2h6YuUrEkk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 14 Jun 2025 22:28:06 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-b9ZbB7WkpVBshOTVtn0S7fAhRMKr47uzr2h6YuUrEkk="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/cvs/fcc1d2b8-6aa8-45bb-86dc-cdfd2027fa9e_AhmedMahmoudMohamed-cv.zn1wyhwzsi.pdf",
+      "AssetFile": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\uploads\\cvs\\fcc1d2b8-6aa8-45bb-86dc-cdfd2027fa9e_AhmedMahmoudMohamed-cv.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "209970"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"b9ZbB7WkpVBshOTVtn0S7fAhRMKr47uzr2h6YuUrEkk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 14 Jun 2025 22:28:06 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "zn1wyhwzsi"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/cvs/fcc1d2b8-6aa8-45bb-86dc-cdfd2027fa9e_AhmedMahmoudMohamed-cv.pdf"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-b9ZbB7WkpVBshOTVtn0S7fAhRMKr47uzr2h6YuUrEkk="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/cvs/fe559c9a-b91b-4d5c-abe6-83be0f711bbf_API.DOC.5qm109hxby.pdf",
+      "AssetFile": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\uploads\\cvs\\fe559c9a-b91b-4d5c-abe6-83be0f711bbf_API.DOC.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "171151"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"TT16/zOfS5B+WV74DJenM7/lVPWhoIvNqJ4ocJs2jps=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 13 May 2025 17:22:36 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "5qm109hxby"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/cvs/fe559c9a-b91b-4d5c-abe6-83be0f711bbf_API.DOC.pdf"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-TT16/zOfS5B+WV74DJenM7/lVPWhoIvNqJ4ocJs2jps="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/cvs/fe559c9a-b91b-4d5c-abe6-83be0f711bbf_API.DOC.pdf",
+      "AssetFile": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\uploads\\cvs\\fe559c9a-b91b-4d5c-abe6-83be0f711bbf_API.DOC.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "171151"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"TT16/zOfS5B+WV74DJenM7/lVPWhoIvNqJ4ocJs2jps=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 13 May 2025 17:22:36 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-TT16/zOfS5B+WV74DJenM7/lVPWhoIvNqJ4ocJs2jps="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/resumes/4823897c-96a9-42c3-9724-676ce156d94c_DataScienceCV.pbngncr4yu.pdf",
+      "AssetFile": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\uploads\\resumes\\4823897c-96a9-42c3-9724-676ce156d94c_DataScienceCV.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "62497"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"605dKu6sue+84eIRYw8UllUiEA8AM5QagbHwXZ9/Ppo=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 31 Dec 1979 21:00:00 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "pbngncr4yu"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/resumes/4823897c-96a9-42c3-9724-676ce156d94c_DataScienceCV.pdf"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-605dKu6sue+84eIRYw8UllUiEA8AM5QagbHwXZ9/Ppo="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/resumes/4823897c-96a9-42c3-9724-676ce156d94c_DataScienceCV.pdf",
+      "AssetFile": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\uploads\\resumes\\4823897c-96a9-42c3-9724-676ce156d94c_DataScienceCV.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "62497"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"605dKu6sue+84eIRYw8UllUiEA8AM5QagbHwXZ9/Ppo=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 31 Dec 1979 21:00:00 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-605dKu6sue+84eIRYw8UllUiEA8AM5QagbHwXZ9/Ppo="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/resumes/4f436832-e581-4b40-8d60-ec8dad535587_DotnetCV.089wfeekqu.pdf",
+      "AssetFile": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\uploads\\resumes\\4f436832-e581-4b40-8d60-ec8dad535587_DotnetCV.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "62542"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"UMIhC931d0mNYvecVq4kJxbzmmyGaCVAF2eBvdcK+TI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 31 Dec 1979 21:00:00 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "089wfeekqu"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/resumes/4f436832-e581-4b40-8d60-ec8dad535587_DotnetCV.pdf"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-UMIhC931d0mNYvecVq4kJxbzmmyGaCVAF2eBvdcK+TI="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/resumes/4f436832-e581-4b40-8d60-ec8dad535587_DotnetCV.pdf",
+      "AssetFile": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\uploads\\resumes\\4f436832-e581-4b40-8d60-ec8dad535587_DotnetCV.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "62542"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"UMIhC931d0mNYvecVq4kJxbzmmyGaCVAF2eBvdcK+TI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 31 Dec 1979 21:00:00 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-UMIhC931d0mNYvecVq4kJxbzmmyGaCVAF2eBvdcK+TI="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/resumes/770090b2-1d88-4376-804a-9d20d63fe654_DotnetCV.089wfeekqu.pdf",
+      "AssetFile": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\uploads\\resumes\\770090b2-1d88-4376-804a-9d20d63fe654_DotnetCV.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "62542"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"UMIhC931d0mNYvecVq4kJxbzmmyGaCVAF2eBvdcK+TI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 31 Dec 1979 21:00:00 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "089wfeekqu"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/resumes/770090b2-1d88-4376-804a-9d20d63fe654_DotnetCV.pdf"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-UMIhC931d0mNYvecVq4kJxbzmmyGaCVAF2eBvdcK+TI="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/resumes/770090b2-1d88-4376-804a-9d20d63fe654_DotnetCV.pdf",
+      "AssetFile": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\uploads\\resumes\\770090b2-1d88-4376-804a-9d20d63fe654_DotnetCV.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "62542"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"UMIhC931d0mNYvecVq4kJxbzmmyGaCVAF2eBvdcK+TI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 31 Dec 1979 21:00:00 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-UMIhC931d0mNYvecVq4kJxbzmmyGaCVAF2eBvdcK+TI="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/resumes/fc60a18b-ec66-41ca-a3a9-9c1c4a6a3bc7_DataScienceCV.pbngncr4yu.pdf",
+      "AssetFile": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\uploads\\resumes\\fc60a18b-ec66-41ca-a3a9-9c1c4a6a3bc7_DataScienceCV.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "62497"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"605dKu6sue+84eIRYw8UllUiEA8AM5QagbHwXZ9/Ppo=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 31 Dec 1979 21:00:00 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "pbngncr4yu"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/resumes/fc60a18b-ec66-41ca-a3a9-9c1c4a6a3bc7_DataScienceCV.pdf"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-605dKu6sue+84eIRYw8UllUiEA8AM5QagbHwXZ9/Ppo="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/resumes/fc60a18b-ec66-41ca-a3a9-9c1c4a6a3bc7_DataScienceCV.pdf",
+      "AssetFile": "C:\\Users\\Lenovo\\Desktop\\New folder (4)\\Backend\\Site_API\\wwwroot\\uploads\\resumes\\fc60a18b-ec66-41ca-a3a9-9c1c4a6a3bc7_DataScienceCV.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "62497"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"605dKu6sue+84eIRYw8UllUiEA8AM5QagbHwXZ9/Ppo=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 31 Dec 1979 21:00:00 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-605dKu6sue+84eIRYw8UllUiEA8AM5QagbHwXZ9/Ppo="
+        }
+      ]
+    }
+  ]
+}
